@@ -1,0 +1,7 @@
+{
+  "name": "AltarSpace AI - Thiết Kế Không Gian Thờ Việt",
+  "description": "Ứng dụng AI giúp phối cảnh sản phẩm đồ thờ vào không gian thờ Việt truyền thống và hiện đại một cách chuyên nghiệp.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
